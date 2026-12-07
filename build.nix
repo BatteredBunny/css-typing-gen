@@ -80,6 +80,6 @@ stdenv.mkDerivation (finalAttrs: {
       if stdenv.hostPlatform.isDarwin then
         "sha256-GZzOap7Fsbu4+v3PO8rRcQvNWW8kAw2FCPPQfV0Yy98="
       else
-        "sha256-NkmtLRHEme7co11milIRBND0Hog5wChFu5S3pinzoBk=";
+        "sha256-J2o1XE26cipAySTKleSyGySLDfD6Fvme8SBjWQ/w5dQ=";
   };
 })
